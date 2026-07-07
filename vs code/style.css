@@ -1,0 +1,43 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background-color:white;
+}
+
+.header{
+    background-color:white;
+}
+
+a{
+    color:gray;
+}
+
+a:hover{
+    color:black;
+}
+
+button{
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+input{
+    padding:10px;
+    border:1px solid lightgray;
+    border-radius:5px;
+}
+
+h1{
+    color:black;
+    text-align:center;
+}
+
+p{
+    color:black;
+    text-align:center;
+}
+
+
